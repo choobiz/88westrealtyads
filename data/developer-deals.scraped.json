@@ -1,11 +1,25 @@
 {
   "source": "mikestewart.ca/vancouver-presale-condo-incentives",
   "sourceUrl": "https://www.mikestewart.ca/vancouver-presale-condo-incentives/",
-  "scrapedAt": "2026-12-06T21:01:55.466Z",
+  "scrapedAt": "2026-12-08T02:43:27.253Z",
   "parserVersion": "1.0",
   "note": "Internal research output. Curate into data/developer-deals.json before publishing on the LP. Schema: project_name, city, incentive_summary (truncated), project_url, headline_dollar (largest $ mentioned).",
   "count": 18,
   "projects": [
+    {
+      "project_name": "Harlin River District by Wesgroup – Prices, Plans, Availability",
+      "city": "Vancouver",
+      "incentive_summary": "10% deposits, $10K credit on studios & 1-bed, $15K credit on 2-beds, $20K credit on 3-beds, Significant savings of up...",
+      "project_url": "https://www.mikestewart.ca/presale/harlin-at-river-district-by-wesgroup-presale-east-vancouver-condos-and-townhomes/",
+      "headline_dollar": "$20K"
+    },
+    {
+      "project_name": "Nature’s Edge by Citadel Properties – Pricing & Plans",
+      "city": "Abbotsford",
+      "incentive_summary": "Save $140K on Home 5 (Was $1,139,900, Now $999,900), Save $200K on Home 7 (Was $1,129,900, Now $929,900), Save $200K ...",
+      "project_url": "https://www.mikestewart.ca/presale/natures-edge-abbotsford-presale-townhomes/",
+      "headline_dollar": "$1,139,900,"
+    },
     {
       "project_name": "Ridgewood Row – The Edgemont Collection North Vancouver — Prices & Floor Plans",
       "city": "North Vancouver",
@@ -19,13 +33,6 @@
       "incentive_summary": "BUYER PROGRAM: 20% Deposit, DEPOSIT STRUCTURE: 1st Deposit is 5% on Signing ($10,000 initial, increased to 5% upon Fi...",
       "project_url": "https://www.mikestewart.ca/presale/brookridge-lane-the-edgemont-collection/",
       "headline_dollar": "$10,000"
-    },
-    {
-      "project_name": "Nature’s Edge by Citadel Properties – Pricing & Plans",
-      "city": "Abbotsford",
-      "incentive_summary": "Save $140K on Home 5 (Was $1,139,900, Now $999,900), Save $200K on Home 7 (Was $1,129,900, Now $929,900), Save $200K ...",
-      "project_url": "https://www.mikestewart.ca/presale/natures-edge-abbotsford-presale-townhomes/",
-      "headline_dollar": "$1,139,900,"
     },
     {
       "project_name": "Hartley Surrey – 10488 138A Street",
@@ -75,13 +82,6 @@
       "incentive_summary": "Over $1,000 in exciting prizes, Apple prizes given away throughout the event, Custom beers from Tinhouse Brewery, Pre...",
       "project_url": "https://www.mikestewart.ca/presale/towns-at-burke-coquitlam-prices-floor-plans/",
       "headline_dollar": "$1,000"
-    },
-    {
-      "project_name": "Bastille Coquitlam by Porte Homes – 209 & 215 McBay Lane",
-      "city": "Coquitlam",
-      "incentive_summary": "Pricing at $800/sf on select 1 & 2 bedroom homes on Floors 2–5, Save up to $100,000, No property transfer tax for eli...",
-      "project_url": "https://www.mikestewart.ca/presale/bastille-maillardville-coquitlam-presale-condos-by-porte-homes/",
-      "headline_dollar": "$100,000,"
     },
     {
       "project_name": "Covent Park Langley — Prices & Floor Plans",
