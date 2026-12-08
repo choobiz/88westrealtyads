@@ -1,11 +1,81 @@
 {
   "source": "mikestewart.ca/vancouver-presale-condo-incentives",
   "sourceUrl": "https://www.mikestewart.ca/vancouver-presale-condo-incentives/",
-  "scrapedAt": "2026-12-08T02:43:27.253Z",
+  "scrapedAt": "2026-12-08T23:52:39.382Z",
   "parserVersion": "1.0",
   "note": "Internal research output. Curate into data/developer-deals.json before publishing on the LP. Schema: project_name, city, incentive_summary (truncated), project_url, headline_dollar (largest $ mentioned).",
   "count": 18,
   "projects": [
+    {
+      "project_name": "Heath West Langley at 7918 204B Street –  Floorplans & Pricing",
+      "city": "Langley",
+      "incentive_summary": "Heath West Langley at 7918 204B Street – Floorplans & Pricing VIP access ahead of the full public launch, Register for Priority Access, Save up to $25,000 on ALL Homes, Limited ti...",
+      "project_url": "https://www.mikestewart.ca/presale/heath-west-langley-townhomes/",
+      "headline_dollar": "$25,000"
+    },
+    {
+      "project_name": "Frame Vancouver – 2727 Kingsway & 5189 Earles Street – Floor Plans & Prices",
+      "city": "Vancouver",
+      "incentive_summary": "1-Bed + Den: $3,000 buyer incentive, Jr. 2-Bed + Den: $6,000 buyer incentive, 2-Bed & 2-Bath + Den: $6,000 buyer ince...",
+      "project_url": "https://www.mikestewart.ca/presale/frame-vancouver-by-coromandel-and-peterson-plans-availability-prices/",
+      "headline_dollar": "$6,000"
+    },
+    {
+      "project_name": "Ashton North Vancouver– Plans, Availability, Prices",
+      "city": "North Vancouver",
+      "incentive_summary": "Up to $50,000 in GST savings for eligible first-time buyers, Property Transfer Tax Exemption on the majority of our h...",
+      "project_url": "https://www.mikestewart.ca/presale/ashton-by-fairborne-homes-lynn-creek-presale-north-vancouver-condos/",
+      "headline_dollar": "$50,000"
+    },
+    {
+      "project_name": "Nolita Kelowna by Fifth Avenue Properties – Price, Plans , Availability",
+      "city": "Kelowna",
+      "incentive_summary": "Up to $40,000 off select homes, FREE condo fees for one year on eligible purchases, Save up to $40,000 off select hom...",
+      "project_url": "https://www.mikestewart.ca/presale/nolita-downtown-kelowna-presale-condos-and-townhomes-by-fifth-avenue-properties/",
+      "headline_dollar": "$40,000"
+    },
+    {
+      "project_name": "Towns at Burke Coquitlam — Prices & Floor Plans",
+      "city": "Coquitlam",
+      "incentive_summary": "Over $1,000 in exciting prizes, Apple prizes given away throughout the event, Custom beers from Tinhouse Brewery, Pre...",
+      "project_url": "https://www.mikestewart.ca/presale/towns-at-burke-coquitlam-prices-floor-plans/",
+      "headline_dollar": "$1,000"
+    },
+    {
+      "project_name": "Culmena Townhomes by Tangerine Developments – Floorplans & Prices",
+      "city": "Coquitlam",
+      "incentive_summary": "$8,888 in savings on all homes for clients, Lunar New Year incentive, Clients enjoy $8,888 in savings on all homes, M...",
+      "project_url": "https://www.mikestewart.ca/presale/culmena-coquitlam-presale-townhomes/",
+      "headline_dollar": "$8,888"
+    },
+    {
+      "project_name": "Atlin at Clayton Crest by Zenterra Developments – Floorplans & Prices",
+      "city": "Surrey",
+      "incentive_summary": "$10,000 credit on purchase, Air conditioning included, Vinyl plank flooring upgrade in the bedrooms, Storage locker i...",
+      "project_url": "https://www.mikestewart.ca/presale/atlin-at-clayton-crest-presales/",
+      "headline_dollar": "$10,000"
+    },
+    {
+      "project_name": "Everwood Townhomes Maple Ridge – Prices & Floorplans",
+      "city": "Maple Ridge",
+      "incentive_summary": "Spring Grill + Chill Promotion including Air Conditioning + Dual Gas BBQ Outlet, valued at $10,000, Save $30,000 on F...",
+      "project_url": "https://www.mikestewart.ca/presale/everwood-townhomes-maple-ridge/",
+      "headline_dollar": "$30,000"
+    },
+    {
+      "project_name": "Hamilton Village Richmond — Prices & Floor Plans",
+      "city": "Richmond",
+      "incentive_summary": "PTT exempt / PTT savings on all homes, First Time Home Buyers pay NO GST ON ALL HOMES, Own For as Low as $24,995 Down...",
+      "project_url": "https://www.mikestewart.ca/presale/hamilton-village-richmond-prices-floor-plans/",
+      "headline_dollar": "$24,995"
+    },
+    {
+      "project_name": "133 West 49th Avenue – Thesis Vancouver by Alabaster Homes",
+      "city": "Vancouver",
+      "incentive_summary": "First-Time Buyer GST Rebate: eligible buyers can receive up to $50,000 back when purchasing a new home, Homes under $...",
+      "project_url": "https://www.mikestewart.ca/presale/thesis-oakridge-vancouver-presale-condos-by-alabaster-homes/",
+      "headline_dollar": "$50,000"
+    },
     {
       "project_name": "Harlin River District by Wesgroup – Prices, Plans, Availability",
       "city": "Vancouver",
@@ -42,52 +112,10 @@
       "headline_dollar": "$25,000,"
     },
     {
-      "project_name": "Botanica Coquitlam by Qualex-Landmark – Plans & Prices",
-      "city": "Coquitlam",
-      "incentive_summary": "All homes qualify for a GST rebate.*, Limited-time incentive: 2 parking stalls included.*, GST Rebates up to $50,000 ...",
-      "project_url": "https://www.mikestewart.ca/presale/botanica-coquitlam-presale-condos-by-qualex-landmark/",
-      "headline_dollar": "$50,000"
-    },
-    {
-      "project_name": "Rail District Abbotsford by Infinity Properties – Plans, Prices, Availability",
-      "city": "Abbotsford",
-      "incentive_summary": "$10,000 buyer credit, Secure your home with just a 5% deposit, A full GST rebate is available for eligible first-time...",
-      "project_url": "https://www.mikestewart.ca/presale/the-rail-district-historic-downtown-abbotsford-presale-condos-townhomes-by-infinity-properties/",
-      "headline_dollar": "$10,000"
-    },
-    {
-      "project_name": "Ironwood Coquitlam 609 Tyndall Street – Plans & Pricing",
-      "city": "Coquitlam",
-      "incentive_summary": "GST REBATES UP TO $50,000 OFF NEW HOMES UNDER $1M FOR FTHB*, Prices are inclusive of current incentives., GST Rebates...",
-      "project_url": "https://www.mikestewart.ca/presale/ironwood-coquitlam-by-qualex-landmark-plans-pricing/",
-      "headline_dollar": "$1M"
-    },
-    {
-      "project_name": "7381 Preston Boulevard – Skyview Mission",
-      "city": "Mission",
-      "incentive_summary": "YEAR-END SAVINGS on select move-in ready homes, NO GST for First Time Home Buyers, NO Property Transfer Tax, ONLY $5,...",
-      "project_url": "https://www.mikestewart.ca/presale/skyview-mission-presale-townhomes/",
-      "headline_dollar": "$5,"
-    },
-    {
-      "project_name": "Grafia Vancouver 2450 Garden Drive",
-      "city": "Vancouver",
-      "incentive_summary": "Sneak Peek Inside...Homes Starting at $499K, Tour our new, fully furnished Show Home this weekend to get a look at ou...",
-      "project_url": "https://www.mikestewart.ca/presale/grafia-on-garden-drive-grandview-woodland-east-vancouver-presale-condos-by-porte-homes/",
-      "headline_dollar": "$499K"
-    },
-    {
-      "project_name": "Towns at Burke Coquitlam — Prices & Floor Plans",
-      "city": "Coquitlam",
-      "incentive_summary": "Over $1,000 in exciting prizes, Apple prizes given away throughout the event, Custom beers from Tinhouse Brewery, Pre...",
-      "project_url": "https://www.mikestewart.ca/presale/towns-at-burke-coquitlam-prices-floor-plans/",
-      "headline_dollar": "$1,000"
-    },
-    {
-      "project_name": "Covent Park Langley — Prices & Floor Plans",
-      "city": "Langley",
-      "incentive_summary": "Be one of the first 30 guests to tour the community and receive a tote bag filled with treats and a gift card., Enter...",
-      "project_url": "https://www.mikestewart.ca/presale/covent-park-langley-prices-floor-plans/",
+      "project_name": "EIGHT in Edgemont Village by I4 – 3175 Canfield Crescent",
+      "city": "North Vancouver",
+      "incentive_summary": "Only four homes remain, Move-in ready duplex homes, Refined design, generous layouts, and a level of finish rarely se...",
+      "project_url": "https://www.mikestewart.ca/presale/canfield-edgemont-village-north-vancouver-presale-townhomes-by-i4-property-group/",
       "headline_dollar": null
     },
     {
@@ -98,38 +126,10 @@
       "headline_dollar": null
     },
     {
-      "project_name": "Popolo – 2235 East Broadway",
-      "city": "Vancouver",
-      "incentive_summary": "New pricing reflecting today's market on final 3 bed homes, Homes come complete with Italian Veneta Cucine cabinets, ...",
-      "project_url": "https://www.mikestewart.ca/presale/popolo-2235-east-broadway-vancouver/",
-      "headline_dollar": null
-    },
-    {
-      "project_name": "Baden Park by Anthem 938 Lytton Street – Prices, Availability, Plans",
-      "city": "North Vancouver",
-      "incentive_summary": "2 parking stalls included, 2 parking stalls included with Feature Home 110, For Feature Home 110 (3 Bed + Den Townhom...",
-      "project_url": "https://www.mikestewart.ca/presale/904-944-lytton-street-north-vancouver-prices-availability-plans/",
-      "headline_dollar": null
-    },
-    {
-      "project_name": "Rydge Maple Ridge – 10640 248 Street",
-      "city": "Maple Ridge",
-      "incentive_summary": "For a limited time, secure a move-in ready home with A/C included., For a limited time, secure a move-in ready home w...",
-      "project_url": "https://www.mikestewart.ca/presale/rydge-by-raicon-developments-albion-presale-maple-ridge-townhomes/",
-      "headline_dollar": null
-    },
-    {
-      "project_name": "Savannah Vancouver – 7789 Yukon Street",
-      "city": "Vancouver",
-      "incentive_summary": "*On select homes only. All promotions are subject to change without notice. Speak with a sales representative for mor...",
-      "project_url": "https://www.mikestewart.ca/presale/savannah-cambie-corridor-vancouver-presale-condos-and-townhomes-by-imani-development/",
-      "headline_dollar": null
-    },
-    {
-      "project_name": "Marlow by Enrich Developments – Plans, Availability, Prices",
-      "city": "Port Coquitlam",
-      "incentive_summary": "Special holiday campaign incentives, Holiday Exclusive",
-      "project_url": "https://www.mikestewart.ca/presale/marlow-by-enrich-developments-central-port-coquitlam-presale-condos/",
+      "project_name": "Covent Park Langley — Prices & Floor Plans",
+      "city": "Langley",
+      "incentive_summary": "Be one of the first 30 guests to tour the community and receive a tote bag filled with treats and a gift card., Enter...",
+      "project_url": "https://www.mikestewart.ca/presale/covent-park-langley-prices-floor-plans/",
       "headline_dollar": null
     }
   ]
