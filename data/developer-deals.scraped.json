@@ -1,7 +1,7 @@
 {
   "source": "mikestewart.ca/vancouver-presale-condo-incentives",
   "sourceUrl": "https://www.mikestewart.ca/vancouver-presale-condo-incentives/",
-  "scrapedAt": "2026-12-08T23:52:39.382Z",
+  "scrapedAt": "2026-12-10T03:50:35.655Z",
   "parserVersion": "1.0",
   "note": "Internal research output. Curate into data/developer-deals.json before publishing on the LP. Schema: project_name, city, incentive_summary (truncated), project_url, headline_dollar (largest $ mentioned).",
   "count": 18,
@@ -105,11 +105,11 @@
       "headline_dollar": "$10,000"
     },
     {
-      "project_name": "Hartley Surrey – 10488 138A Street",
-      "city": "Surrey",
-      "incentive_summary": "Buyers Save $25,000, The first 10 purchasers will save $25,000, First 10 purchasers will save $25,000, First 10 purch...",
-      "project_url": "https://www.mikestewart.ca/presale/hartley-surrey-city-centre-presale-condos-townhomes-by-porte-homes/",
-      "headline_dollar": "$25,000,"
+      "project_name": "Ōku at 8080 Oak Street – Ulmus Development",
+      "city": "Vancouver",
+      "incentive_summary": "Enter the Oku Social Media Contest for a chance to win 2 tickets & parking to a Canucks Game., Holiday Buyer Incentiv...",
+      "project_url": "https://www.mikestewart.ca/presale/oku/",
+      "headline_dollar": null
     },
     {
       "project_name": "EIGHT in Edgemont Village by I4 – 3175 Canfield Crescent",

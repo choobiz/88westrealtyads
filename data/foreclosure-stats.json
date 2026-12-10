@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-08T23:52:41.896Z",
+  "scrapedAt": "2026-12-10T03:50:38.053Z",
   "sources": [
     {
       "name": "Simon Clayton (Macdonald Realty)",
@@ -11,7 +11,7 @@
       "name": "Macnabs (Royal LePage Elite West)",
       "url": "https://www.themacnabs.com/foreclosures-and-court-ordered-sales/",
       "ok": true,
-      "mlsCount": 13
+      "mlsCount": 12
     },
     {
       "name": "Realtyvibe (Sutton Premier)",
@@ -38,7 +38,7 @@
       "mlsCount": 0
     }
   ],
-  "bestEstimate": 13,
+  "bestEstimate": 12,
   "marketingNumber": 389,
   "note": "Stat scrape only — no listing details captured. Lightweight HTTP fetch, no headless browser, so JS-rendered pages return 0. Replace this entire script with a SQL count once GVR WebAPI is provisioned (see docs/gvr-database-schema.md)."
 }
