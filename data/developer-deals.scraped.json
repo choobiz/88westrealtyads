@@ -1,7 +1,7 @@
 {
   "source": "mikestewart.ca/vancouver-presale-condo-incentives",
   "sourceUrl": "https://www.mikestewart.ca/vancouver-presale-condo-incentives/",
-  "scrapedAt": "2026-12-10T03:50:35.655Z",
+  "scrapedAt": "2026-12-11T06:18:28.120Z",
   "parserVersion": "1.0",
   "note": "Internal research output. Curate into data/developer-deals.json before publishing on the LP. Schema: project_name, city, incentive_summary (truncated), project_url, headline_dollar (largest $ mentioned).",
   "count": 18,
@@ -12,6 +12,27 @@
       "incentive_summary": "Heath West Langley at 7918 204B Street – Floorplans & Pricing VIP access ahead of the full public launch, Register for Priority Access, Save up to $25,000 on ALL Homes, Limited ti...",
       "project_url": "https://www.mikestewart.ca/presale/heath-west-langley-townhomes/",
       "headline_dollar": "$25,000"
+    },
+    {
+      "project_name": "Circle at Concord Brentwood by Concord Pacific – Prices & Floorplans",
+      "city": "Burnaby",
+      "incentive_summary": "Up to $100,000 in Move-In Allowance, Up to 36 months of Maintenance Fee Reimbursement, Parking & Locker Credit, Recei...",
+      "project_url": "https://www.mikestewart.ca/presale/circle-at-concord-brentwood-presale-condos/",
+      "headline_dollar": "$100,000"
+    },
+    {
+      "project_name": "Silverbrook Langley — Prices & Floor Plans",
+      "city": "Langley",
+      "incentive_summary": "$20,000 Price Savings, Only $20,000 Deposit Required, $20,000 Savings Incentive on Home 71 (B1a Plan), Home 71 is a 1...",
+      "project_url": "https://www.mikestewart.ca/presale/silverbrook-langley-prices-floor-plans/",
+      "headline_dollar": "$20,000"
+    },
+    {
+      "project_name": "Inlet District Port Moody – Price & Floor Plans",
+      "city": "Port Moody",
+      "incentive_summary": "LIMITED-TIME INCENTIVE, Buyer Incentives: $5K on Studios, Buyer Incentives: $8K on Jr. 2-Bedrooms, Buyer Incentives: ...",
+      "project_url": "https://www.mikestewart.ca/presale/coronation-park-port-moody-presale-condos-by-wesgroup-properties/",
+      "headline_dollar": "$8K"
     },
     {
       "project_name": "Frame Vancouver – 2727 Kingsway & 5189 Earles Street – Floor Plans & Prices",
@@ -70,39 +91,25 @@
       "headline_dollar": "$24,995"
     },
     {
-      "project_name": "133 West 49th Avenue – Thesis Vancouver by Alabaster Homes",
-      "city": "Vancouver",
-      "incentive_summary": "First-Time Buyer GST Rebate: eligible buyers can receive up to $50,000 back when purchasing a new home, Homes under $...",
-      "project_url": "https://www.mikestewart.ca/presale/thesis-oakridge-vancouver-presale-condos-by-alabaster-homes/",
-      "headline_dollar": "$50,000"
+      "project_name": "Rindall by Woodbridge Homes – 2150 Rindall Ave, Port Coquitlam",
+      "city": "Port Coquitlam",
+      "incentive_summary": "Rindall by Woodbridge Homes – 2150 Rindall Ave, Port Coquitlam *Value of incentives is based on home type and some conditions apply. Speak to sales team to learn more., Value of in...",
+      "project_url": "https://www.mikestewart.ca/presale/rindall-by-woodbridge-presale-townhomes/",
+      "headline_dollar": null
     },
     {
-      "project_name": "Harlin River District by Wesgroup – Prices, Plans, Availability",
-      "city": "Vancouver",
-      "incentive_summary": "10% deposits, $10K credit on studios & 1-bed, $15K credit on 2-beds, $20K credit on 3-beds, Significant savings of up...",
-      "project_url": "https://www.mikestewart.ca/presale/harlin-at-river-district-by-wesgroup-presale-east-vancouver-condos-and-townhomes/",
-      "headline_dollar": "$20K"
+      "project_name": "Blacktail Maple Ridge — Prices & Floor Plans",
+      "city": "Maple Ridge",
+      "incentive_summary": "ONLY 5% down for the first 5 homes sold!, Only 1 Duplex and 1 Triplex will be released, Homes will be sold on a first...",
+      "project_url": "https://www.mikestewart.ca/presale/blacktail-maple-ridge-prices-floor-plans/",
+      "headline_dollar": null
     },
     {
-      "project_name": "Nature’s Edge by Citadel Properties – Pricing & Plans",
-      "city": "Abbotsford",
-      "incentive_summary": "Save $140K on Home 5 (Was $1,139,900, Now $999,900), Save $200K on Home 7 (Was $1,129,900, Now $929,900), Save $200K ...",
-      "project_url": "https://www.mikestewart.ca/presale/natures-edge-abbotsford-presale-townhomes/",
-      "headline_dollar": "$1,139,900,"
-    },
-    {
-      "project_name": "Ridgewood Row – The Edgemont Collection North Vancouver — Prices & Floor Plans",
-      "city": "North Vancouver",
-      "incentive_summary": "BUYER PROGRAM: 20% Deposit, DEPOSIT STRUCTURE: 1st Deposit is 5% on Signing ($10,000 initial, increased to 5% upon Fi...",
-      "project_url": "https://www.mikestewart.ca/presale/ridgewood-row-the-edgemont-collection/",
-      "headline_dollar": "$10,000"
-    },
-    {
-      "project_name": "Brookridge Lane – The Edgemont Collection by Domus Homes North Vancouver — Prices & Floor Plans",
-      "city": "North Vancouver",
-      "incentive_summary": "BUYER PROGRAM: 20% Deposit, DEPOSIT STRUCTURE: 1st Deposit is 5% on Signing ($10,000 initial, increased to 5% upon Fi...",
-      "project_url": "https://www.mikestewart.ca/presale/brookridge-lane-the-edgemont-collection/",
-      "headline_dollar": "$10,000"
+      "project_name": "15835 85 Avenue – Fleetwood Village Condos by Dawson + Sawyer – Surrey MLS Listings",
+      "city": "Surrey",
+      "incentive_summary": "Air Conditioning and Kitchen Islands included., No GST for qualifying first time buyers, Only 2% Deposit - The lowest...",
+      "project_url": "https://www.mikestewart.ca/presale/15835-85-avenue-fleetwood-village-condos-by-dawson-sawyer-surrey-mls-listings/",
+      "headline_dollar": null
     },
     {
       "project_name": "Ōku at 8080 Oak Street – Ulmus Development",
@@ -123,13 +130,6 @@
       "city": "Richmond",
       "incentive_summary": "Complimentary tea latte handcrafted by the acclaimed Paragon Tea Room when visiting between noon and 1:30 pm this Sat...",
       "project_url": "https://www.mikestewart.ca/presale/aurora-at-talistar-richmond-prices-floor-plans/",
-      "headline_dollar": null
-    },
-    {
-      "project_name": "Covent Park Langley — Prices & Floor Plans",
-      "city": "Langley",
-      "incentive_summary": "Be one of the first 30 guests to tour the community and receive a tote bag filled with treats and a gift card., Enter...",
-      "project_url": "https://www.mikestewart.ca/presale/covent-park-langley-prices-floor-plans/",
       "headline_dollar": null
     }
   ]
