@@ -1,7 +1,7 @@
 {
   "source": "mikestewart.ca/vancouver-presale-condo-incentives",
   "sourceUrl": "https://www.mikestewart.ca/vancouver-presale-condo-incentives/",
-  "scrapedAt": "2026-12-16T21:28:49.469Z",
+  "scrapedAt": "2026-12-17T18:09:53.454Z",
   "parserVersion": "1.0",
   "note": "Internal research output. Curate into data/developer-deals.json before publishing on the LP. Schema: project_name, city, incentive_summary (truncated), project_url, headline_dollar (largest $ mentioned).",
   "count": 18,
@@ -12,6 +12,20 @@
       "incentive_summary": "Rindall by Woodbridge Homes – 2150 Rindall Ave, Port Coquitlam Up to $40,000 off if you purchase a home by December 21, Additional $10,000 off on the final three- and four-bedroom ...",
       "project_url": "https://www.mikestewart.ca/presale/rindall-by-woodbridge-presale-townhomes/",
       "headline_dollar": "$40,000"
+    },
+    {
+      "project_name": "Florin Coquitlam by Allaire Living",
+      "city": "Coquitlam",
+      "incentive_summary": "Live Free for One Year promotion valued up to $114,000, 12 Months Mortgage Payments Covered, 12 Months Strata Payment...",
+      "project_url": "https://www.mikestewart.ca/presale/rochester-burquitlam-coquitlam-presale-condos-townhomes-by-allaire-living/",
+      "headline_dollar": "$114,000,"
+    },
+    {
+      "project_name": "Griffon Townhomes by Sunmark – 207 Street and 77A Avenue",
+      "city": "Langley",
+      "incentive_summary": "Up to $26,000 in upgrades included with new Griffon home, Only 7 A Series homes remain, New Pricing: Only 5 A Series ...",
+      "project_url": "https://www.mikestewart.ca/presale/griffon-townhomes-langley/",
+      "headline_dollar": "$26,000"
     },
     {
       "project_name": "Signature Townhomes by Crescent Creek – Floorplans & Prices",
@@ -77,31 +91,24 @@
       "headline_dollar": "$1,088,800"
     },
     {
-      "project_name": "Culmena Townhomes by Tangerine Developments – Floorplans & Prices",
-      "city": "Coquitlam",
-      "incentive_summary": "$30,000 PURCHASER CREDIT, Every move in ready home comes fully upgraded with laminate flooring throughout, fireplaces...",
-      "project_url": "https://www.mikestewart.ca/presale/culmena-coquitlam-presale-townhomes/",
-      "headline_dollar": "$30,000"
+      "project_name": "Aston by Archwood Developments – Availability, Plans, Prices",
+      "city": "Langley",
+      "incentive_summary": "Only one A2 Plan remains, Only $20,000 deposit",
+      "project_url": "https://www.mikestewart.ca/presale/aston-willoughby-langley-presale-townhomes-by-archwood-developments/",
+      "headline_dollar": "$20,000"
     },
     {
-      "project_name": "The Ridge at Vista Point – Pricing & Plans",
-      "city": "Langford",
-      "incentive_summary": "Receive at $20,000 credit on any home that includes an upgrade package on offers written by the end of 2026, other te...",
-      "project_url": "https://www.mikestewart.ca/presale/the-ridge-at-vista-point-victoria-presales/",
-      "headline_dollar": "$20,000"
+      "project_name": "Timber House – 310 Salter Street",
+      "city": "New Westminster",
+      "incentive_summary": "Reduced starting prices across all home types compared to previous pricing, Prices are before GST, and subject to cha...",
+      "project_url": "https://www.mikestewart.ca/presale/310-salter/",
+      "headline_dollar": null
     },
     {
       "project_name": "Smith & Farrow – Availability, Plans, Prices",
       "city": "Coquitlam",
       "incentive_summary": "Year-end leasing promotions on 1, 2 & 3 bedroom rental homes, Parking + Storage ONE YEAR FREE, SPRING PROMOTION: Last...",
       "project_url": "https://www.mikestewart.ca/presale/boffo-smith-farrow-burquitlam-presale-skytrain-condos-townhomes/",
-      "headline_dollar": null
-    },
-    {
-      "project_name": "Florin Coquitlam by Allaire Living",
-      "city": "Coquitlam",
-      "incentive_summary": "Live Free for One Year: 12 months of mortgage payments covered, Live Free for One Year: 12 months of strata payments ...",
-      "project_url": "https://www.mikestewart.ca/presale/rochester-burquitlam-coquitlam-presale-condos-townhomes-by-allaire-living/",
       "headline_dollar": null
     },
     {
@@ -123,13 +130,6 @@
       "city": "Port Coquitlam",
       "incentive_summary": "Flexible deposit structures and monthly numbers available upon request, Custom options and incentives available to he...",
       "project_url": "https://www.mikestewart.ca/presale/the-poco-presale-condos/",
-      "headline_dollar": null
-    },
-    {
-      "project_name": "7381 Preston Boulevard – Skyview Mission",
-      "city": "Mission",
-      "incentive_summary": "Pricing reflects current buyer incentives, A-Series homes feature over 1,730 sq. ft. of living space, 575 sq. ft. pri...",
-      "project_url": "https://www.mikestewart.ca/presale/skyview-mission-presale-townhomes/",
       "headline_dollar": null
     }
   ]
