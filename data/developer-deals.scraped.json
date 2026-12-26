@@ -1,10 +1,10 @@
 {
   "source": "mikestewart.ca/vancouver-presale-condo-incentives",
   "sourceUrl": "https://www.mikestewart.ca/vancouver-presale-condo-incentives/",
-  "scrapedAt": "2026-12-25T19:08:46.793Z",
+  "scrapedAt": "2026-12-26T17:54:27.050Z",
   "parserVersion": "1.0",
   "note": "Internal research output. Curate into data/developer-deals.json before publishing on the LP. Schema: project_name, city, incentive_summary (truncated), project_url, headline_dollar (largest $ mentioned).",
-  "count": 17,
+  "count": 16,
   "projects": [
     {
       "project_name": "Raven’s Park by Urban Coast – 9688 182a Street, Surrey",
@@ -77,6 +77,13 @@
       "headline_dollar": null
     },
     {
+      "project_name": "Queens on King George by Dawson + Sawyer – Plans & Pricing",
+      "city": "Surrey",
+      "incentive_summary": "Win a Free Condo cornhole contest: Winner will have Pre-Sale Contract deposit refunded and purchase price reduced to ...",
+      "project_url": "https://www.mikestewart.ca/presale/queens-on-king-george-surrey/",
+      "headline_dollar": null
+    },
+    {
       "project_name": "Gradience Langley – Prices & Floor Plans",
       "city": "Langley",
       "incentive_summary": "Included with all homes: 2 Covered Parking, EV Charging Rough-in, Central Air, Gas Range with oven, Side by Side gara...",
@@ -102,20 +109,6 @@
       "city": "Langley Township",
       "incentive_summary": "Custom upgrades include: Central air conditioning, Built in entertainment centre, Custom lighting, Custom side by sid...",
       "project_url": "https://www.mikestewart.ca/presale/renfrew-townhomes-by-castlehill-homes-langley-willoughby-presales/",
-      "headline_dollar": null
-    },
-    {
-      "project_name": "2186 Gilmore Avenue & 4186 Lougheed Highway – Gilmore Place Burnaby By Onni Developments",
-      "city": "Burnaby",
-      "incentive_summary": "Exciting new incentives available (details provided at the event), Exciting new incentives (details available at the ...",
-      "project_url": "https://www.mikestewart.ca/presale/gilmore-place-burnaby-by-onni-developments/",
-      "headline_dollar": null
-    },
-    {
-      "project_name": "Bailey Vancouver – 4928 Quebec Street",
-      "city": "Vancouver",
-      "incentive_summary": "Built to Step 4 energy efficiency standards, Designed to meet Step 4 of the BC Energy Step Code, engineered to use up...",
-      "project_url": "https://www.mikestewart.ca/presale/bailey-riley-park-vancouver-presale-condos-by-streetside-developments/",
       "headline_dollar": null
     },
     {
