@@ -1,10 +1,10 @@
 {
   "source": "mikestewart.ca/vancouver-presale-condo-incentives",
   "sourceUrl": "https://www.mikestewart.ca/vancouver-presale-condo-incentives/",
-  "scrapedAt": "2026-12-26T17:54:27.050Z",
+  "scrapedAt": "2026-12-27T18:18:31.972Z",
   "parserVersion": "1.0",
   "note": "Internal research output. Curate into data/developer-deals.json before publishing on the LP. Schema: project_name, city, incentive_summary (truncated), project_url, headline_dollar (largest $ mentioned).",
-  "count": 16,
+  "count": 17,
   "projects": [
     {
       "project_name": "Raven’s Park by Urban Coast – 9688 182a Street, Surrey",
@@ -12,6 +12,13 @@
       "incentive_summary": "Raven’s Park by Urban Coast – 9688 182a Street, Surrey Save up to almost $100,000!, Save up to almost $100,000 on select homes, Save Up To $55,000, Almost $100,000 in poten...",
       "project_url": "https://www.mikestewart.ca/presale/ravens-park-presale-townhomes/",
       "headline_dollar": "$100,000"
+    },
+    {
+      "project_name": "Ironwood Coquitlam 609 Tyndall Street – Plans & Pricing",
+      "city": "Coquitlam",
+      "incentive_summary": "Winter savings — up to $120,000, Winter savings with up to $120,000 off your purchase price, Deposit structure: $10,0...",
+      "project_url": "https://www.mikestewart.ca/presale/ironwood-coquitlam-by-qualex-landmark-plans-pricing/",
+      "headline_dollar": "$120,000,"
     },
     {
       "project_name": "Towns at Burke Coquitlam — Prices & Floor Plans",
