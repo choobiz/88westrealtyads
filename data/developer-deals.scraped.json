@@ -1,100 +1,86 @@
 {
   "source": "mikestewart.ca/vancouver-presale-condo-incentives",
   "sourceUrl": "https://www.mikestewart.ca/vancouver-presale-condo-incentives/",
-  "scrapedAt": "2027-01-01T20:38:37.638Z",
+  "scrapedAt": "2027-01-02T18:49:22.867Z",
   "parserVersion": "1.0",
   "note": "Internal research output. Curate into data/developer-deals.json before publishing on the LP. Schema: project_name, city, incentive_summary (truncated), project_url, headline_dollar (largest $ mentioned).",
   "count": 17,
   "projects": [
     {
-      "project_name": "Scott + 77 by Realco Properties – Floorplans & Pricing",
-      "city": "Delta",
-      "incentive_summary": "Strata approx. $402/month, Second bathroom with a soaker tub, Ensuite with double vanity, Gas range and quartz counte...",
-      "project_url": "https://www.mikestewart.ca/presale/scott-77-delta-presale-condos/",
-      "headline_dollar": "$402"
+      "project_name": "Bastille Coquitlam by Porte Homes – 209 & 215 McBay Lane",
+      "city": "Coquitlam",
+      "incentive_summary": "Buy before December 31st with only $5,000 deposit (ended December 31, 2026), Move in before the holidays with just a $5,000 deposit (December 2026 offer, now past), Own with $...",
+      "project_url": "https://www.mikestewart.ca/presale/bastille-maillardville-coquitlam-presale-condos-by-porte-homes/",
+      "headline_dollar": "$5,000"
     },
     {
-      "project_name": "128 West Woodstock Avenue – Oakhaus Vancouver Townhomes by Everglade",
-      "city": "Vancouver",
-      "incentive_summary": "New pricing available on remaining 3-bedroom townhomes, Final 3 Bedroom with Rooftop Patio reduced from $1,888,800 to...",
-      "project_url": "https://www.mikestewart.ca/presale/oakhaus-cambie-corridor-vancouver-presale-townhomes-by-everglade-development/",
-      "headline_dollar": "$1,888,800"
+      "project_name": "The City of Lougheed First Neighbourhood by Shape Properties – Availability, Plans, Prices",
+      "city": "Burnaby",
+      "incentive_summary": "$5,000 decoration allowance on all home purchases made from now until December 31st (ended December 31, 2026), GST Rebate: simplify the GST reb...",
+      "project_url": "https://www.mikestewart.ca/presale/the-city-of-lougheed-first-neighbourhood-burnaby-presale-condos-by-shape-properties/",
+      "headline_dollar": "$5,000"
     },
     {
-      "project_name": "Pure West 49th – 263 West 49th Avenue",
-      "city": "Vancouver",
-      "incentive_summary": "5% GST SAVINGS FOR FIRST-TIME BUYERS*, Homes above $1.5M: Not eligible, Homes between $1M - $1.5M: Partial GST rebate...",
-      "project_url": "https://www.mikestewart.ca/presale/pure-west-49th-by-lavern-developments-plans-availability-prices/",
-      "headline_dollar": "$1.5M"
+      "project_name": "Siena Burnaby by Landa Global – Plans, Prices, Availability",
+      "city": "Burnaby",
+      "incentive_summary": "Home 301 comes with central air conditioning, two parking stalls, and a storage locker, $10,000 incentive on Home 301...",
+      "project_url": "https://www.mikestewart.ca/presale/siena-at-the-heights-by-i4-properties-presale-north-burnaby-condos/",
+      "headline_dollar": "$10,000"
     },
     {
-      "project_name": "Belvedere Surrey –  9675 King George Boulevard",
+      "project_name": "Aavand by Canada West Group – Prices, Plans, Availability",
+      "city": "Coquitlam",
+      "incentive_summary": "Developer will credit the federal First Time Home Buyers' GST Rebate (up to $50,000 in GST relief) directly on the st...",
+      "project_url": "https://www.mikestewart.ca/presale/aavand-burquitlam-presale-coquitlam-condos-by-canada-west-group/",
+      "headline_dollar": "$50,000"
+    },
+    {
+      "project_name": "Park George Surrey by Concord Pacific – Availability, Prices, Plans",
       "city": "Surrey",
-      "incentive_summary": "Belvedere Surrey – 9675 King George Boulevard 2 + 2 + 2 + 2 offer!, Ability to accommodate completion and move-in within 21 days, 2 parking stalls (Bonus parking s...",
-      "project_url": "https://www.mikestewart.ca/presale/belvedere-by-square-nine-developments-surrey-city-centre-presale-condos/",
-      "headline_dollar": null
+      "incentive_summary": "0.99% 3-Year Mortgage Rate (Subsidy payment based on developer assumptions and calculations.), Up to $35,000 Furnitur...",
+      "project_url": "https://www.mikestewart.ca/presale/park-george-concord-pacific-surrey-presale-condos/",
+      "headline_dollar": "$35,000"
     },
     {
-      "project_name": "Wordsworth by Polygon – 6138 Birney Avenue",
+      "project_name": "2250 East 1st Avenue – Templeton by Dimex Group",
       "city": "Vancouver",
-      "incentive_summary": "Storage locker included, Two parking stalls with EV rough-in included, Final four cityhomes available, Close-out prom...",
-      "project_url": "https://www.mikestewart.ca/presale/wordsworth-point-grey-presale-vancouver-condos-and-townhomes-by-polygon-homes/",
-      "headline_dollar": null
-    },
-    {
-      "project_name": "Nolia by Handmade Homes – Pricing & Plans",
-      "city": "Vancouver",
-      "incentive_summary": "Passive House Design delivering silence, trusted air, and comfort, Signature Passive House Certified Townhome at an U...",
-      "project_url": "https://www.mikestewart.ca/presale/nolia-vancouver/",
-      "headline_dollar": null
-    },
-    {
-      "project_name": "The Cut East Van Phase 2 – Plans & Pricing",
-      "city": "Vancouver",
-      "incentive_summary": "Qualifies for RBC's Green Home Mortgage, which may offer preferred mortgage rates and greater flexibility, Save up to...",
-      "project_url": "https://www.mikestewart.ca/presale/the-cut-phase-2-vancouver-presales/",
-      "headline_dollar": null
-    },
-    {
-      "project_name": "602 East 2nd Street – Morrison Walk North Vancouver",
-      "city": "North Vancouver",
-      "incentive_summary": "GST relief for First-Time Home Buyers on qualifying new homes, Property Transfer Tax exemptions on qualifying homes u...",
-      "project_url": "https://www.mikestewart.ca/presale/morrison-walk-north-vancouver-presale-townhomes/",
-      "headline_dollar": null
-    },
-    {
-      "project_name": "Townside Village Townhomes by Warwickshire – Plans & Prices",
-      "city": "Langley",
-      "incentive_summary": "Top-floor laundry and added storage, Two-car tandem garage for vehicles and equipment, Improved pricing on A Plan hom...",
-      "project_url": "https://www.mikestewart.ca/presale/townside-village-townhomes-langley/",
-      "headline_dollar": null
-    },
-    {
-      "project_name": "The Loop South Surrey at 2350 165th Street",
-      "city": "Surrey",
-      "incentive_summary": "Side-by-side garage with parking & extra storage, Private balcony with direct access from living area, Features open ...",
-      "project_url": "https://www.mikestewart.ca/presale/the-loop-grandview-heights-surrey-presale-townhomes-by-gramercy-developments/",
-      "headline_dollar": null
-    },
-    {
-      "project_name": "Marilyn on the Park by Sync Properties – Plans & Pricing",
-      "city": "Langley",
-      "incentive_summary": "Flex Credit options: A Year of Groceries, The Ultimate Vacation, Mortgage Buydown, Decorating Allowance, Strata Fee C...",
-      "project_url": "https://www.mikestewart.ca/presale/marilyn-on-the-park-by-sync-properties-plans-pricing/",
-      "headline_dollar": null
-    },
-    {
-      "project_name": "King & Columbia by Forme Development",
-      "city": "Vancouver",
-      "incentive_summary": "EV-ready parking and storage included, Black Friday early price reduction on move-in-ready D1 townhome, newly priced ...",
-      "project_url": "https://www.mikestewart.ca/presale/king-and-columbia-cambie-corridor-bancouver-presale-townhomes-by-forme-development/",
+      "incentive_summary": "Visit Templeton this weekend. You might just find a deal better than Black Friday! (November 27, 2026 notice, now past), Up to 90% savings in heating cost...",
+      "project_url": "https://www.mikestewart.ca/presale/templeton-2250-east-1-st-avenue/",
       "headline_dollar": null
     },
     {
       "project_name": "3668 West 10th Avenue – Raphael Vancouver by Landa Global – Availability, Plans, Prices",
       "city": "Vancouver",
-      "incentive_summary": "Newly reduced pricing, Visit us this weekend for an early sneak peek of the exclusive savings coming to Raphael, Get ...",
+      "incentive_summary": "Newly reduced pricing, Visit us this weekend for an early sneak peek of the exclusive savings coming to Raphael (January 2026 notice, now past), Get ...",
       "project_url": "https://www.mikestewart.ca/presale/alma-10th-landa-presale-vancouver-luxury-condos/",
+      "headline_dollar": null
+    },
+    {
+      "project_name": "Rove Condominiums by Staburn Group – Plans, Availability, Prices",
+      "city": "North Vancouver",
+      "incentive_summary": "Models and values subject to availability and may be substituted with items of equal or greater value., Home Package ...",
+      "project_url": "https://www.mikestewart.ca/presale/rove-pemberton-heights-north-vancouver-presale-condos-by-staburn-group/",
+      "headline_dollar": null
+    },
+    {
+      "project_name": "MTN Village – The Row Squamish — Prices & Floor Plans",
+      "city": "Squamish",
+      "incentive_summary": "B Plan includes air conditioning (PTAC in living), B Plan includes two outdoor spaces, B Plan includes parking for th...",
+      "project_url": "https://www.mikestewart.ca/presale/mtn-village-the-row-squamish-prices-floor-plans/",
+      "headline_dollar": null
+    },
+    {
+      "project_name": "639 Aspen Street – The Grove by Foster Living",
+      "city": "Coquitlam",
+      "incentive_summary": "Only 3 G Plan homes remain, Gated front yard, seamless main-floor entry, flex space, and direct parkade access, 3 Bed...",
+      "project_url": "https://www.mikestewart.ca/presale/the-grove-by-foster-living/",
+      "headline_dollar": null
+    },
+    {
+      "project_name": "Chelsea at The Boroughs South Surrey — Prices & Floor Plans",
+      "city": "Surrey",
+      "incentive_summary": "First-time home buyers can save the full 5% GST through the First-Time Home Buyer GST Rebate on any remaining Chelsea...",
+      "project_url": "https://www.mikestewart.ca/presale/chelsea-at-the-boroughs-south-surrey-prices-floor-plans/",
       "headline_dollar": null
     },
     {
@@ -105,24 +91,38 @@
       "headline_dollar": null
     },
     {
-      "project_name": "Elmwood by Marcon Coquitlam – Availability, Plans, Prices",
+      "project_name": "Elwynn Green Townhomes – 7895 162 Street Surrey",
+      "city": "Surrey",
+      "incentive_summary": "Eligible for FTHB Rebates: Qualifying first-time buyers can get back as much as the full 5% GST!, Just 2.5% Deposit (...",
+      "project_url": "https://www.mikestewart.ca/presale/elwynn-green-surrey-fleetwood-presale-townhomes-by-elegant-development/",
+      "headline_dollar": null
+    },
+    {
+      "project_name": "Ridgewood Polygon – 3637 Sheffield Avenue – Floorplans & Prices",
       "city": "Coquitlam",
-      "incentive_summary": "5% GST savings available to eligible first-time homebuyers only (GST rebate program), New pricing available on final ...",
-      "project_url": "https://www.mikestewart.ca/presale/elmwood-burquitlam-west-coquitlam-presale-condos-by-marcon-developments/",
+      "incentive_summary": "3 year 2.99% mortgage helper, Monthly mortgage helper or upfront savings, Exclusive mortgage helper based on 2.99% fo...",
+      "project_url": "https://www.mikestewart.ca/presale/ridgewood-by-polygon/",
       "headline_dollar": null
     },
     {
-      "project_name": "2250 East 1st Avenue – Templeton by Dimex Group",
+      "project_name": "Bailey Vancouver – 4928 Quebec Street",
       "city": "Vancouver",
-      "incentive_summary": "Visit Templeton this weekend. You might just find a deal better than Black Friday!, Up to 90% savings in heating cost...",
-      "project_url": "https://www.mikestewart.ca/presale/templeton-2250-east-1-st-avenue/",
+      "incentive_summary": "Built to Step 4 energy efficiency standards, Designed to meet Step 4 of the BC Energy Step Code, engineered to use up...",
+      "project_url": "https://www.mikestewart.ca/presale/bailey-riley-park-vancouver-presale-condos-by-streetside-developments/",
       "headline_dollar": null
     },
     {
-      "project_name": "Clive at Collingwood by Nexst Properties – 3264 Vanness Avenue",
-      "city": "Vancouver",
-      "incentive_summary": "Potential GST rebates for eligible buyers, Property Transfer Tax (PTT) savings for eligible first-time buyers",
-      "project_url": "https://www.mikestewart.ca/presale/clive-at-collingwood-east-vancouver-skytrain-presale-condos/",
+      "project_name": "6468 Willingdon Avenue- The Standard by Anthem",
+      "city": "Burnaby",
+      "incentive_summary": "Limited-time Bigger Than Friday savings on select homes at The Standard, Extra 1% stacked on top of the limited time ...",
+      "project_url": "https://www.mikestewart.ca/presale/the-standard-by-anthem/",
+      "headline_dollar": null
+    },
+    {
+      "project_name": "Park George II by Concord Pacific – Prices, Availability, Plans",
+      "city": "Surrey",
+      "incentive_summary": "Adjusted pricing on the remaining eight move-in-ready homes, TH4 includes DBL Garage with storage, Suite 3506 include...",
+      "project_url": "https://www.mikestewart.ca/presale/park-george-ii-by-concord-pacific-surrey-city-centre-presale-condominiums-and-townhomes/",
       "headline_dollar": null
     }
   ]
